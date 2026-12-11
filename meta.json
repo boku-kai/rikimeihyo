@@ -1,0 +1,65 @@
+{
+ "id": "w362",
+ "repo": "rikimeihyo",
+ "repository": "https://github.com/boku-kai/rikimeihyo",
+ "title": "力命表",
+ "writer": "鍾繇",
+ "script": "楷書",
+ "era": "魏",
+ "country": "中国",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "books/npm-k000133",
+   "title": "晉唐正書 二 冊 (國立故宮博物院)",
+   "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000133_%E6%99%89%E5%94%90%E6%AD%A3%E6%9B%B8_%E4%BA%8C_%E5%86%8A.pdf",
+   "credit": "晉唐正書（二） 冊。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw (Wikimedia Commons の PDF「NPM-故帖000133 晉唐正書 二 冊」から)",
+   "frames": [
+    {
+     "file": "books/npm-k000133/images/001-1.jpg",
+     "thumb": "books/npm-k000133/thumbs/001-1.jpg",
+     "page": "001.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      1195,
+      615,
+      820,
+      1775
+     ]
+    },
+    {
+     "file": "books/npm-k000133/images/001-2.jpg",
+     "thumb": "books/npm-k000133/thumbs/001-2.jpg",
+     "page": "001.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      260,
+      615,
+      820,
+      1775
+     ]
+    },
+    {
+     "file": "books/npm-k000133/images/002.jpg",
+     "thumb": "books/npm-k000133/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      1195,
+      615,
+      820,
+      1775
+     ]
+    }
+   ]
+  }
+ ]
+}
